@@ -1,0 +1,21 @@
+[debug] [2025-05-14T09:05:32.058Z] ----------------------------------------------------------------------
+[debug] [2025-05-14T09:05:32.062Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\ADVANCE COMPUTERS\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-05-14T09:05:32.063Z] CLI Version:   14.2.2
+[debug] [2025-05-14T09:05:32.063Z] Platform:      win32
+[debug] [2025-05-14T09:05:32.063Z] Node Version:  v22.13.0
+[debug] [2025-05-14T09:05:32.064Z] Time:          Wed May 14 2025 14:05:32 GMT+0500 (Pakistan Standard Time)
+[debug] [2025-05-14T09:05:32.064Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-05-14T09:05:32.074Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-05-14T09:05:32.074Z] > authorizing via signed-in user (muhammadahmad2005129@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\netflix-app
+

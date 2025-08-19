@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #111;
+}
+
+.profile {
+  height: 100vh;
+  background-color: #111;
+  color: white;
+}
+
+.profile__body {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile__body > h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  border-bottom: 1px solid gray;
+  padding-bottom: 10px;
+}
+
+.profile__info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.profile__avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 4px;
+  margin-right: 40px;
+  object-fit: cover;
+}
+
+
+.profile__plans {
+  margin-top: 10px;
+}
+
+.profile__plans > h3 {
+  font-size: 1.5rem;
+  border-bottom: 1px solid gray;
+}
+
+.profile__plan {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+.profile__plans > h4{
+  font-size: 1.7rem;
+  border-bottom: 1px solid gray;
+  
+}
+
+.profile__planInfo h5 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.profile__planInfo h6 {
+  margin: 5px 0 0;
+  font-size: 0.9rem;
+  color: gray;
+}
+
+.profile__subscribe,
+.profile__signout,
+.profile__current {
+  padding: 8px 15px;
+  border: none;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s ease all;
+}
+
+.profile__subscribe {
+  background-color: #e50914;
+  color: white;
+}
+
+.profile__subscribe:hover {
+  background-color: #b00710;
+}
+
+.profile__current {
+  background-color: gray;
+  color: white;
+  cursor: default;
+}
+
+.profile__signout {
+  width: 100%;
+  margin-top: 30px;
+  background-color: #e50914;
+  color: white;
+}
